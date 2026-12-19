@@ -1,148 +1,27 @@
-<!-- Typing animation introduction -->
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=30&duration=1800&pause=300&color=60A5FA&center=true&multiline=true&repeat=false&width=800&height=120&lines=Hi%2C+I'm+Devashish!;Passionate+Backend+Engineer;Building+Impactful%2C+Production-Grade+Systems" 
-    alt="Typing SVG"
-  />
-</div>
+# Devashish Boini
 
+Inference and ML systems engineer. I work on how LLMs are served: scheduling, KV cache memory and GPU kernels. Software Engineer at Salesforce, B.Tech from IIT Hyderabad, based in Hyderabad.
 
+## Featured: [token-tram](https://github.com/DevashishBoini/token-tram)
 
+An LLM inference engine written from scratch in PyTorch and Triton, built one stage at a time (continuous batching, paged KV cache, a prefix cache on a radix tree, fused kernels, CUDA graphs, split-key attention) and measured against vLLM and SGLang on one RTX 5070 Ti.
 
+| Qwen3-0.6B, RTX 5070 Ti | token-tram | vLLM | SGLang |
+|---|---|---|---|
+| Decode step at 4,096 tokens | 2.6 ms | 2.5 ms | 2.6 ms |
+| First token, typical load | 10.9 ms | 11.7 ms | 13.7 ms |
+| Offline throughput | within 6% of the faster of the two | | |
 
-<h3 align="center">🚀 Backend Engineer | LLM Systems Builder | Retrieval Architect | GenAI Enthusiast</h3>
+[Write-up with interactive charts](https://devashish-boini.vercel.app/projects/token-tram) · [All twelve stages](https://github.com/DevashishBoini/token-tram#stages)
 
-<h3 align="center">👀 Profile Visitors</h3>
+## Other work
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DevashishBoini&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+- [openRouter](https://github.com/DevashishBoini/openRouter): a multi-tenant LLM API gateway with one OpenAI-compatible endpoint
+- [tiny-kiwi](https://github.com/DevashishBoini/tiny-kiwi): multi-hop hybrid RAG over codebases
+- [nl2sql](https://github.com/DevashishBoini/nl2sql): natural language to SQL with read-only execution
 
----
+## Working with
 
+Python, PyTorch, Triton, C++, FastAPI, vLLM and SGLang (as comparison points), Postgres, Redis, Docker.
 
-## 🔥 About Me
-
-<!---
-
-👋 Hi, I’m **Devashish**, a Software Engineer focused on building scalable backend systems and LLM-powered applications.
-
---->
-
-
-<br>
-
-<img align="right" width="420" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" />
-
-### I build and explore:
-
-
-- 🧠 LLM + RAG Architectures  
-- 🔍 Semantic Retrieval Pipelines  
-- ⚙️ Scalable backends  
-- 📊 AI-driven analytics systems  
-
-<br>
-
-💼 Software Engineer @ Salesforce  
-🎓 B.Tech – IIT Hyderabad  
-📍 Hyderabad, India  
-
-<br clear="right"/>
-
-
-
-
----
-
-## 🌐 Find Me Here
-
-<p align="center">
-  <a href="https://linkedin.com/in/devashish-boini"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-  <a href="mailto:bdevashish957@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://leetcode.com/u/bdevashish957/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://github.com/DevashishBoini"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/></a>
-</p>
-
----
-
-## 💻 Tech Stack ⚡
-
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase)
-
-![FAISS](https://img.shields.io/badge/FAISS-005571?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-430098?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-FF4C60?style=for-the-badge)
-
-
-
-<!---
-
-## 🚀 What I Build
-
-🔎 Multi-Hop Hybrid RAG Engines  
-📄 Structure-Aware Document Intelligence Systems  
-🧠 Natural Language to SQL Engines  
-📊 AI-Driven KPI Root Cause Analysis Agents  
-⚡ Real-time backend systems with RBAC + WebSockets  
-
-
---->
-
-<!---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DevashishBoini&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevashishBoini&layout=compact&theme=tokyonight" />
-</p>
-
---->
-
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-</p>
-
-<!---
-
-## 💭 Dev Philosophy
-
-> Build systems that are **correct, scalable, and reasoning-aware** — not just prompt wrappers.
-
---->
-
-<!---
-
-<p align="center">
-⭐ If you find my work interesting, feel free to star my repositories ⭐
-</p>
-
---->
+[Portfolio](https://devashish-boini.vercel.app) · [LinkedIn](https://www.linkedin.com/in/devashish-boini) · [X](https://x.com/bdevashish957)
