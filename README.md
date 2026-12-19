@@ -58,7 +58,7 @@
 
 ## 🚀 Featured: [token-tram](https://github.com/DevashishBoini/token-tram)
 
-An LLM inference engine written from scratch in PyTorch and Triton, built in twelve stages (continuous batching, paged KV cache, prefix cache on a radix tree, fused kernels, CUDA graphs, split-key attention) and measured against vLLM and SGLang on one RTX 5070 Ti.
+**An LLM inference engine written from scratch in PyTorch and Triton, within 6% of vLLM and SGLang on throughput.** Decode step at 4,096 tokens cut from **96 ms to 2.6 ms**, median first token from **1,794 ms to 24 ms**, kernel launches per step from 1,597 to 6. Built in twelve stages (continuous batching, paged KV cache, prefix cache on a radix tree, fused kernels, CUDA graphs, split-key attention) and measured on 42 workloads on one RTX 5070 Ti.
 
 | Qwen3-0.6B, RTX 5070 Ti | token-tram | vLLM | SGLang |
 |---|---|---|---|
